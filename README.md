@@ -14,6 +14,8 @@ Consulte também a [lista de repositórios da organização](https://github.com/
 
 ## Preparar uma versão
 
+O pack brasileiro usa `config/text_translate/ExternalTexts_br.json` para os textos adicionais e `config/furniture_translate/FurnitureData_br.json` para os mobis. Os produtos usam `config/product_translate/ProductData_br.json`. Preserve as chaves de texto, os identificadores e os parâmetros como `%username%` ao editar esses arquivos.
+
 1. Copie para uma pasta vazia fora do checkout os arquivos autorizados para distribuição e uso no hotel. Inclua em `licenses/` as atribuições e os textos exigidos pelas licenças aplicáveis.
 2. Organize as pastas `config/`, `clothes/`, `furniture/` e as demais conforme consumidas pelo cliente. Coloque ícones em uma pasta real `icons/` se usados. As configurações exigidas são `EffectMap.json`, `ExternalTexts.json`, `FigureData.json`, `FigureMap.json`, `FurnitureData.json`, `HabboAvatarActions.json`, `ProductData.json` e `UITexts.jsonc`, em `config/`.
 3. Gere o pacote com Python 3.9+ e revise a lista de arquivos. A opção `--reviewed` confirma a revisão de procedência e autorização dos arquivos. O comando recusa a raiz de um checkout, links, arquivos ocultos e entradas fora das pastas esperadas. Para a mesma árvore, a ordem e os metadados normalizados permitem comparar builds por SHA-256.
