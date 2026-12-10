@@ -1,2 +1,7 @@
 # Gerado pelo monorepo-splitter
 .env
+
+# Artefatos de release
+releases/
+*.tar.gz
+*.sha256
